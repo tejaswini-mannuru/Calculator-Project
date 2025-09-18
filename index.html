@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+  <div class="hero">
+      <div class="content">
+          <h1 class="heading">Simple Calculator Using</h1>
+          <img src="./logo-2582748_640.webp" alt="html" width="200px" height="200px">
+          <img src="./logo-2582747_1280 css.webp" alt="css" width="200px" height="200px">
+          <img src="./374972 js.webp" alt="js" width="200px" height="200px">
+      </div>
+
+
+        <div class="calculator">
+
+      
+          <input type="text" id="input-box" placeholder="0">
+          <div class="row1">
+              <button onclick="clearResponse()">AC</button>
+              <button onclick="deleteResponse()">DEL</button>
+              <button onclick="insertvalue('%')">%</button>
+              <button onclick="insertvalue('/')" class="fourth">/</button>
+          </div>
+
+          <div class="row2">
+              <button onclick="insertvalue('7')">7</button>
+              <button onclick="insertvalue('8')">8</button>
+              <button onclick="insertvalue('9')">9</button>
+              <button onclick="insertvalue('*')" class="fourth">*</button>
+
+          </div>
+
+          <div class="row3">
+              <button onclick="insertvalue('4')">4</button>
+              <button onclick="insertvalue('5')">5</button>
+              <button onclick="insertvalue('6')">6</button>
+              <button onclick="insertvalue('-')" class="fourth">-</button>
+
+          </div>
+
+          <div class="row4">
+              <button onclick="insertvalue('1')">1</button>
+              <button onclick="insertvalue('2')">2</button>
+              <button onclick="insertvalue('3')">3</button>
+              <button onclick="insertvalue('+')" class="fourth">+</button>
+
+          </div>
+
+          <div class="row5">
+              <button onclick="insertvalue('00')">00</button>
+              <button onclick="insertvalue('0')">0</button>
+              <button onclick="insertvalue('.')">.</button>
+              <button onclick="calculate('=')" class="orange">=</button>
+
+          </div>
+    
+        </div>
+
+    </div>
+    
+    <script src="index.js" charset="UTF-8"></script>
+</body>
+</html>
